@@ -1,0 +1,40 @@
+# Build outputs
+build/
+build_*/
+build-*/
+out/
+bin/
+cmake-build-*/
+x64/
+Debug/
+Release/
+
+# Compiled binaries, objects, resources & dependency files
+*.exe
+*.o
+*.obj
+*.res
+*.d
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.a
+
+# Runtime logs & temp backups
+*.log
+*.log.*
+*.tmp
+*.bak
+*.bcd.bak
+backups/
+iso/
+
+# Local planning / next-release notes (keep private locally)
+IMPLEMENTATION_PLAN.md
+
+# IDE & OS metadata
+.vs/
+.vscode/
+.DS_Store
+Thumbs.db
